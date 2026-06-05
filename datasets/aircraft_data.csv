@@ -1,0 +1,260 @@
+registration,model,manufacturer,icao_type_code,owner
+VT-ISQ,A20N,Airbus,A20N,IndiGo
+VT-IMB,A21N,Airbus,A21N,IndiGo
+JA870J,B789,Boeing,B789,Air Japan
+HZ-AK34,B773,Boeing,B777,Saudi Arabian Airlines
+VT-IFV,A320,Airbus,A320,IndiGo
+B-8231,A332,Airbus,A330,China Eastern Airlines
+VT-IAS,A320,Airbus,A320,IndiGo
+VT-NCV,A21N,Airbus,A21N,IndiGo
+VT-IRX,A21N,Airbus,A21N,IndiGo
+VT-TGH,B738,Boeing,B738,Air India Express
+VT-ICV,A21N,Airbus,A21N,IndiGo
+VT-SYZ,B738,Boeing,B738,SpiceJet
+VT-ANT,B788,Boeing,B788,Air India
+VT-IFR,A320,Airbus,A320,IndiGo
+VT-NCG,A21N,Airbus,A21N,IndiGo
+VT-IMU,A21N,Airbus,A21N,IndiGo
+VT-NHD,A21N,Airbus,A21N,IndiGo
+VT-BXD,B38M,Boeing,B38M,Air India Express
+VT-BXI,B38M,Boeing,B38M,Air India Express
+VT-BKK,A320,Airbus,A320,AIX Connect
+VT-IXG,A20N,Airbus,A20N,IndiGo
+VT-NHB,A21N,Airbus,A21N,IndiGo
+VT-ALN,B773,Boeing,B773,Air India
+VT-ICZ,A21N,Airbus,A21N,IndiGo
+VT-IMC,A21N,Airbus,A21N,IndiGo
+4R-MRE,A320,Airbus,A320,SriLankan Airlines
+VT-IWN,A21N,Airbus,A21N,IndiGo
+VT-RTF,A20N,Airbus,A20N,Air India Express
+VT-BWX,B38M,Boeing,B38M,Air India Express
+A6-ENQ,B773,Boeing,B777,Emirates
+VT-JRF,A359,Airbus,A359,Air India
+VT-IRY,A21N,Airbus,A21N,IndiGo
+VT-ILM,A21N,Airbus,A21N,IndiGo
+VT-IPZ,A20N,Airbus,A20N,IndiGo
+VT-BXQ,B38M,Boeing,B38M,Air India Express
+VT-ISM,A20N,Airbus,A20N,IndiGo
+VT-ILE,A21N,Airbus,A21N,IndiGo
+VT-IXD,A20N,Airbus,A20N,IndiGo
+A6-BLY,B789,Boeing,B789,Etihad Airways
+VT-ILR,A21N,Airbus,A21N,IndiGo
+VT-IBH,A21N,Airbus,A21N,IndiGo
+VT-IFM,A320,Airbus,A320,IndiGo
+VT-IPV,A20N,Airbus,A20N,IndiGo
+VT-ICM,A21N,Airbus,A21N,IndiGo
+VT-ILH,A21N,Airbus,A21N,IndiGo
+HZ-NS26,A20N,Airbus,A20N,flynas
+OD-MRN,A320,Airbus,A320,Middle East Airlines
+A6-EPM,B773,Boeing,B777,Emirates
+A6-FMK,B738,Boeing,B738,flydubai
+A6-ENF,B773,Boeing,B773,Emirates
+9V-MBB,B738,Boeing,Unknown,Singapore Airlines
+9V-MBI,B738,Boeing,B738,Singapore Airlines
+9V-SHL,A359,Airbus,A350,Singapore Airlines
+9V-SHR,A359,Airbus,A359,Singapore Airlines
+G-ZBJG,B788,Boeing,B788,British Airways
+G-VBEL,B789,Boeing,B789,Virgin Atlantic
+HB-JHN,A333,Airbus,A330,SWISS
+N942JB,A321,Airbus,A321,JetBlue Airways
+N3138J,BCS3,Airbus,BCS3,JetBlue Airways
+N4073J,A21N,Airbus,A21N,JetBlue Airways
+N822AN,B789,Boeing,B789,American Airlines
+G-STBK,B773,Boeing,B773,British Airways
+N528DE,A21N,Airbus,A21N,Delta Air Lines
+N649JB,A320,Airbus,A320,JetBlue Airways
+N332NB,A319,Airbus,A319,Delta Air Lines
+N416YX,E175,Embraer,E175,Republic Airways
+G-VIIG,B772,Boeing,B772,British Airways
+N236JQ,E175,Embraer,E175,Republic Airways
+N850AN,B789,Boeing,B789,American Airlines
+N845MH,B764,Boeing,B764,Delta Air Lines
+N485PX,CRJ9,Canadair,CRJ9,Endeavor Air
+N115HQ,E175,Embraer,E175,Republic Airways
+N3730B,B738,Boeing,B738,Delta Air Lines
+N871DN,B739,Boeing,Unknown,Delta Air Lines
+D-AIBJ,A319,Airbus,A319,Lufthansa
+9H-HFA,A333,Airbus,A330,Hi Fly Malta
+TS-INT,A320,Airbus,A320,Nouvelair Tunisie
+D-AIJM,A20N,Airbus,A20N,Lufthansa City Airlines
+D-AIAS,A30B,Airbus,A306,Lufthansa
+9A-MUC,A319,Airbus,A319,Condor
+HB-JVY,E190,Embraer,E190,Condor
+D-ATCG,A321,Airbus,A321,Condor
+D-AINY,A20N,Airbus,A20N,Lufthansa
+D-AILF,A319,Airbus,A319,Lufthansa
+OE-INE,A320,Airbus,A320,EasyJet Europe
+D-AIEQ,A21N,Airbus,A21N,Lufthansa
+D-AICA,A320,Airbus,A320,Condor
+VT-TSD,B789,Boeing,B789,Air India
+VT-TVC,A21N,Airbus,A21N,Air India
+HZ-NS39,A20N,Airbus,A20N,flynas
+D-AIMN,A388,Airbus,A380,Lufthansa
+VT-NCD,A21N,Airbus,A21N,IndiGo
+G-VLIB,A35K,Airbus,A35K,Virgin Atlantic
+VT-IZB,A20N,Airbus,A20N,IndiGo
+VT-IQL,A20N,Airbus,A20N,IndiGo
+VT-CIP,A20N,Airbus,A320,Air India
+F-GSPA,B772,Boeing,B777,Air France
+VT-NCK,A21N,Airbus,A21N,IndiGo
+VT-IIF,A20N,Airbus,A20N,IndiGo
+9K-CBE,A20N,Airbus,A20N,Jazeera Airways
+VT-BWB,B38M,Boeing,B38M,Air India Express
+4K-AZ80,A320,Airbus,A320,AZAL Azerbaijan Airlines
+OK-TVS,B738,Boeing,B738,Eurowings
+VT-IIR,A20N,Airbus,A20N,IndiGo
+VN-A532,A321,Airbus,A321,VietJetAir
+VT-SGG,B738,Boeing,B738,SpiceJet
+D-AIVB,A359,Airbus,A350,Lufthansa
+9H-CXD,B738,Boeing,B738,SpiceJet
+VT-MXI,B38M,Boeing,B38M,SpiceJet
+VT-IBF,A21N,Airbus,A21N,IndiGo
+VT-NHR,A21N,Airbus,A21N,IndiGo
+VT-NCQ,A21N,Airbus,A21N,IndiGo
+VT-IIH,A20N,Airbus,A20N,IndiGo
+VT-EXC,A320,Airbus,A320,Air India
+VT-ISL,A20N,Airbus,A20N,IndiGo
+VT-GHI,B738,Boeing,B738,Air India Express
+9M-AGQ,A20N,Airbus,A320,AirAsia
+VT-BXM,B38M,Boeing,B38M,Air India Express
+VT-IQU,A20N,Airbus,A20N,IndiGo
+VT-IWS,A21N,Airbus,A21N,IndiGo
+VT-BWC,B38M,Boeing,B38M,Air India Express
+G-YMMT,B772,Boeing,B772,British Airways
+VT-AIY,AT75,ATR,AT75,Alliance Air
+VT-NCS,A21N,Airbus,A21N,IndiGo
+VT-NCA,A21N,Airbus,A21N,IndiGo
+9M-RAM,A20N,Airbus,A320,AirAsia
+9M-AGO,A20N,Airbus,A320,AirAsia
+HS-TEX,A333,Airbus,A333,Thai Express
+9M-MXL,B738,Boeing,B738,Malaysia Airlines
+VT-IIY,A20N,Airbus,A20N,IndiGo
+A9C-XB,A21N,Airbus,A21N,Gulf Air
+VT-IPD,A20N,Airbus,A20N,IndiGo
+VT-ITV,A20N,Airbus,A320,IndiGo
+VT-NHI,A21N,Airbus,A21N,IndiGo
+VT-IAQ,A320,Airbus,A320,IndiGo
+A4O-OVG,A20N,Airbus,A20N,SalamAir
+VT-IID,A20N,Airbus,A20N,IndiGo
+VT-IIW,A20N,Airbus,A20N,IndiGo
+VT-NCZ,A21N,Airbus,A21N,IndiGo
+VT-BXH,B38M,Boeing,B38M,Air India Express
+9K-CBB,A20N,Airbus,A321,Jazeera Airways
+VT-IQC,A20N,Airbus,A20N,IndiGo
+VT-NHH,A21N,Airbus,A21N,IndiGo
+VT-NHE,A21N,Airbus,A21N,IndiGo
+VT-IBY,A21N,Airbus,A21N,IndiGo
+VT-IPQ,A20N,Airbus,A20N,IndiGo
+B-1307,B738,Boeing,B738,China Eastern Airlines
+VT-EXD,A320,Airbus,A320,Air India Express
+VT-IFS,A320,Airbus,A320,IndiGo
+VT-IIK,A20N,Airbus,A20N,IndiGo
+9M-AHY,A320,Airbus,A320,AirAsia
+A6-ENW,B773,Boeing,B777,Emirates
+A6-EDQ,A388,Airbus,A388,Emirates
+A6-EPH,B773,Boeing,B777,Emirates
+VT-MXD,B38M,Boeing,B38M,SpiceJet
+A6-EEC,A388,Airbus,A380,Emirates
+A6-EGH,B773,Boeing,B773,Emirates
+A6-ECJ,B773,Boeing,B773,Emirates
+VT-BXA,B38M,Boeing,B38M,Air India Express
+A6-ENM,B773,Boeing,B773,Emirates
+ET-AVB,A359,Airbus,A350,Ethiopian Airlines
+A6-EON,A388,Airbus,A388,Emirates
+9V-SME,A359,Airbus,A359,Singapore Airlines
+B-HLQ,A333,Airbus,A333,Cathay Pacific
+9V-SJD,A343,Airbus,A343,Singapore Airlines
+9V-SJF,A359,Airbus,A359,Singapore Airlines
+JA826J,B788,Boeing,B788,ZIPAIR Tokyo
+F-GSQL,B773,Boeing,B773,Air France
+VH-EBD,A332,Airbus,A332,Qantas
+B-LDP,A332,Airbus,A332,Air Hong Kong
+9V-SCC,B781,Boeing,B78X,Singapore Airlines
+B-322A,A21N,Airbus,A21N,China Southern Airlines
+9V-SHB,A359,Airbus,A350,Singapore Airlines
+9V-NCJ,A21N,Airbus,A21N,Scoot
+VH-QPC,A333,Airbus,A333,Qantas
+9V-SWL,B773,Boeing,B777,Singapore Airlines
+HS-KME,B737,Boeing,B738,K-Mile Air
+B-5903,A332,Airbus,A330,China Eastern Airlines
+9V-SDB,B781,Boeing,B78X,Singapore Airlines
+9V-MBO,B38M,Boeing,B38M,Singapore Airlines
+9V-OFD,B788,Boeing,B788,Scoot
+XY-ALK,A319,Airbus,A319,Myanmar Airways International
+9V-SCQ,B781,Boeing,B78X,Singapore Airlines
+9V-SCJ,B781,Boeing,B78X,Singapore Airlines
+G-EUYP,A320,Airbus,A320,British Airways
+G-DBCF,A319,Airbus,A319,British Airways
+TF-IAE,A21N,Airbus,A21N,Icelandair
+N767AJ,B772,Boeing,B772,American Airlines
+N27997,B789,Boeing,B789,United Airlines
+EI-NSC,A20N,Airbus,A20N,Aer Lingus
+PH-AXM,A21N,Airbus,A21N,KLM
+G-TTNM,A20N,Airbus,A20N,British Airways
+G-EUUL,A320,Airbus,A320,British Airways
+G-EUUH,A320,Airbus,A320,British Airways
+N843AN,B789,Boeing,B789,American Airlines
+N668UA,B763,Boeing,B763,United Airlines
+N424DX,A330,Airbus,A330,Delta Air Lines
+G-TTNC,A20N,Airbus,A320,British Airways
+N919AN,B738,Boeing,B738,American Airlines
+LX-VCA,747,Boeing,Unknown,Cargolux
+N997JL,A321,Airbus,A321,JetBlue Airways
+N232PQ,CRJ9,Canadair,CRJ9,Endeavor Air
+N855NW,A332,Airbus,A330,Delta Air Lines
+HB-JHH,A333,Airbus,A330,Delta Air Lines
+N144DU,BCS1,Airbus,BCS1,Delta Air Lines
+N343RY,B738,Boeing,B738,American Airlines
+CC-BBG,B788,Boeing,B788,LATAM Chile
+HP-1846,Unknown,Boeing,B738,Copa Airlines
+N3739P,B738,Boeing,B738,Delta Air Lines
+N864DN,B739,Boeing,Unknown,Delta Air Lines
+N979JT,A321,Airbus,A321,JetBlue Airways
+N645JB,A320,Airbus,A320,JetBlue Airways
+OH-LTT,A333,Airbus,A333,Finnair
+N561JB,A320,Airbus,A320,JetBlue Airways
+N563JB,A320,Airbus,A320,JetBlue Airways
+N3156J,BCS3,Airbus,BCS3,JetBlue Airways
+N829SK,CRJ9,Canadair,CRJ9,Endeavor Air
+4X-ECC,B772,Boeing,B772,El Al
+N990JL,A321,Airbus,A321,JetBlue Airways
+F-HBLA,E190,Embraer,E190,HOP!
+F-HUVM,A359,Airbus,A359,Air France
+F-HEPI,A320,Airbus,A320,Air France
+F-HBLN,E190,Embraer,E190,HOP!
+F-HPND,BCS3,Airbus,BCS3,Air France
+F-HZUN,BCS3,Airbus,BCS3,Air France
+F-HZUT,BCS3,Airbus,BCS3,Air France
+F-HPNR,BCS3,Airbus,BCS3,Air France
+B-2769,B788,Boeing,B788,Xiamen Airlines
+F-GSPN,B772,Boeing,B772,Air France
+F-GZNI,B773,Boeing,B773,Air France
+F-HPNG,BCS3,Airbus,BCS3,Air France
+HB-JCB,BCS3,Airbus,BCS3,Delta Air Lines
+D-AIWA,A320,Airbus,A320,Lufthansa
+D-ABPF,B789,Boeing,B789,Lufthansa
+D-AINZ,A20N,Airbus,A20N,Lufthansa
+D-AIJD,A20N,Airbus,A20N,Lufthansa
+D-AIZB,A320,Airbus,A320,Lufthansa
+9A-CTH,A319,Airbus,A319,Croatia Airlines
+D-AIZW,A320,Airbus,A320,Lufthansa
+D-AISC,A321,Airbus,A321,Lufthansa
+PH-EXG,E175,Embraer,E175,KLM Cityhopper
+D-AILK,A319,Airbus,A319,Lufthansa
+D-AILL,A319,Airbus,A319,Lufthansa
+I-JENF,E190,Embraer,E190,Air Dolomiti
+D-AIZJ,A320,Airbus,A320,Lufthansa
+D-AIWK,A320,Airbus,A320,Lufthansa
+D-AIDG,A321,Airbus,A321,Lufthansa
+A6-BMF,B781,Boeing,B78X,Etihad Airways
+D-AIUA,A320,Airbus,A320,Lufthansa
+D-AIZC,A320,Airbus,A320,Lufthansa
+D-AIBA,A319,Airbus,A319,Lufthansa
+I-JENE,E190,Embraer,E190,Air Dolomiti
+HB-JCD,BCS3,Airbus,BCS3,SWISS
+D-AIZE,A320,Airbus,A320,Lufthansa
+D-AIZS,A320,Airbus,A320,Lufthansa
+D-AILC,A319,Airbus,A319,Lufthansa
+D-AINI,A20N,Airbus,A321,Lufthansa
+D-AIUJ,A320,Airbus,A320,Lufthansa
+D-AIXA,A359,Airbus,A359,Lufthansa

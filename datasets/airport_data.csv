@@ -1,0 +1,13 @@
+icao_code,iata_code,name,city,country,continent,latitude,longitude,timezone
+VIDP,DEL,New Delhi Indira Gandhi,New Delhi,India,Asia,28.5665,77.1031,Asia/Kolkata
+VABB,BOM,Mumbai Chhatrapati Shivaji,Mumbai,India,Asia,19.0887,72.8679,Asia/Kolkata
+VOBL,BLR,Bangalore Bengaluru,Bangalore,India,Asia,13.197899,77.7063,Asia/Kolkata
+VOMM,MAA,Chennai,Chennai,India,Asia,12.990005,80.1693,Asia/Kolkata
+VOHS,HYD,Hyderabad Rajiv Gandhi,Hyderabad,India,Asia,17.231318,78.429855,Asia/Kolkata
+VECC,CCU,Kolkata Netaji Subhash Chandra Bose,Kolkata,India,Asia,22.6547,88.4467,Asia/Kolkata
+OMDB,DXB,Dubai,Dubai,United Arab Emirates,Asia,25.252798,55.3644,Asia/Dubai
+WSSS,SIN,Singapore Changi,Singapore,Singapore,Asia,1.35019,103.994,Asia/Singapore
+EGLL,LHR,London Heathrow,London,United Kingdom,Europe,51.4706,-0.461941,Europe/London
+KJFK,JFK,New York John F Kennedy,New York,United States,North America,40.6398,-73.7789,America/New_York
+LFPG,CDG,Paris Charles de Gaulle,Paris,France,Europe,49.0128,2.549999,Europe/Paris
+EDDF,FRA,Frankfurt-am-Main,Frankfurt-am-Main,Germany,Europe,50.0264,8.543129,Europe/Berlin
