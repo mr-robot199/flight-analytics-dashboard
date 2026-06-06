@@ -20,7 +20,7 @@ def get_connection():
     connection = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="nadeer@123",
+        password="YOUR_PASSWORD",
         database="flight_analytics"
     )
     return connection
